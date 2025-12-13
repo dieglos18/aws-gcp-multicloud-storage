@@ -14,13 +14,6 @@ The project uses:
 - IAM Role with Identity Federation for secure authentication
 - GCS Bucket as destination
 
-## Prerequisites
-
-- Active AWS account
-- GCP account (includes 90-day free tier)
-- AWS CLI installed
-- gcloud CLI installed
-- Basic IAM knowledge
 
 ## Implementation Steps
 
@@ -82,25 +75,6 @@ Check status in GCP Console:
 3. Storage Transfer Service simplifies complex cross-cloud transfers
 4. Manifest files provide selective control over file transfers
 
-## Project Structure
-```
-aws-gcp-multicloud-storage/
-├── README.md
-├── docs/
-│   └── legendary-aws-multicloud-storage.pdf
-├── diagrams/
-│   └── architecture-diagram.png
-├── scripts/
-│   └── setup-s3-bucket.sh
-└── config/
-    └── iam-role-policy.json
-```
-
-## References
-
-- [AWS S3 Documentation](https://docs.aws.amazon.com/s3/)
-- [GCP Storage Transfer Service](https://cloud.google.com/storage-transfer-service/docs)
-- [AWS IAM Identity Federation](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers.html)
 
 ## Author
 
